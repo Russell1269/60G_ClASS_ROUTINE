@@ -1,0 +1,40 @@
+{
+  "name": "Uttara University — Class Routine",
+  "short_name": "UU Routine",
+  "description": "Offline-capable class routine and exam planner for Uttara University, CSE Batch 60-F.",
+  "id": "/",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#111411",
+  "theme_color": "#111411",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "./icons/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Today's Classes",
+      "short_name": "Today",
+      "url": "./index.html"
+    },
+    {
+      "name": "Weekly Routine",
+      "short_name": "Weekly",
+      "url": "./weekly.html"
+    },
+    {
+      "name": "Exams",
+      "short_name": "Exams",
+      "url": "./exams.html"
+    }
+  ]
+}

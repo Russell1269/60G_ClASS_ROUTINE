@@ -1,57 +1,90 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style.css" />
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
-      crossorigin="anonymous"
-    />
-    <title>About</title>
-  </head>
-  <body>
-    <header class="site-header">
-      <h1 class="site-title">Class Routine</h1>
-      <p class="site-subtitle">About</p>
+﻿<!doctype html>
+<html lang="en" data-theme="dark">
 
-      <nav class="top-nav" aria-label="Primary">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#111411" />
+
+  <title>About — Uttara University Class Routine</title>
+  <meta name="description" content="About the Uttara University Class Routine app — an offline-capable planner built for CSE Batch 60-F." />
+
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="icons/logo.svg" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="UU Routine" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">UU</span>
+        <span class="brand-text">
+          <span class="site-title">Uttara University</span>
+          <span class="site-subtitle">CSE • Batch 60-F • About</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-controls="primaryNav" aria-expanded="false">
+        <span class="menu-icon" aria-hidden="true"></span>
+      </button>
+
+      <nav class="top-nav" id="primaryNav" aria-label="Primary">
         <a href="index.html">Today</a>
         <a href="weekly.html">Weekly Routine</a>
-        <a href="announcements.html">Announcements</a>
         <a href="exams.html">Exams</a>
-        <a href="offdays.html">Off Days</a>
-        <a href="deadlines.html">Deadlines</a>
         <a href="about.html">About</a>
       </nav>
-    </header>
 
-    <main class="page">
-      <section class="routine-section" id="about">
-        <h2 class="section-title">About the Developer</h2>
-        <div class="about">
-          <p><strong>Developer:</strong> Rasel Hasan</p>
-          <p>
-            <strong>Contact:</strong> <a href="mailto:rasel01@uttarauniversity.edu.bd">rasel01@uttarauniversity.edu.bd</a>
-          </p>
-          <p class="muted">This is a fully static class routine + academic planner.</p>
-        </div>
-      </section>
-    </main>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme">
+          Light
+        </button>
+      </div>
+    </div>
+  </header>
 
-    <footer>
-      <p>Last updated: 26 May 2026</p>
-      <p>Made for CSE Batch 60-A</p>
-      <p><i> @Rasel Hasan</i></p>
-    </footer>
+  <main class="page" id="main">
+    <section class="routine-section" id="about">
+      <h1 class="section-title">About</h1>
+      <div class="about">
+        <p><strong>Developer:</strong> <a href="https://port-folio-self-f89f.vercel.app/" target="_blank" rel="noopener noreferrer">Rasel Hasan</a></p>
+        <p>
+          <strong>Contact:</strong>
+          <a href="mailto:rasel01@uttarauniversity.edu.bd">rasel01@uttarauniversity.edu.bd</a>
+        </p>
+        <p>
+          <strong>Previous questions:</strong>
+          <a href="https://qnotes-archive.vercel.app/" target="_blank" rel="noopener noreferrer">Qnotes-archive</a>
+        </p>
+        <p>
+          This is a fully static, offline-capable class routine and academic planner for
+          Uttara University.
+        </p>
+        <p class="muted">
+          Built with vanilla HTML, CSS and JavaScript as a Progressive Web App — install it
+          from your browser and it will keep working without an internet connection.
+        </p>
+      </div>
+    </section>
+  </main>
 
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-      crossorigin="anonymous"
-    ></script>
-  </body>
+  <footer>
+    <p>Last updated: 13 Sept 2026</p>
+    <p>Made for CSE Batch 60-F</p>
+    <p><i>@Rasel Hasan</i></p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+
+  <script type="module" src="script.js"></script>
+</body>
+
 </html>
-
